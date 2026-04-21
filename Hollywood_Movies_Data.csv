@@ -1,0 +1,201 @@
+Movie,Studio,Genre,Rating,Language,Release_Year,Era,Runtime_Min,Budget_M,Box_Office_M,Profit_M,Opening_Weekend_M,Screens,IMDB_Score,RT_Score,Awards_Won,Is_Sequel,Is_Franchise,Movie_Count
+Movie_1,Warner Bros,Comedy,G,English,2000,2000s,110,260.8,481.7,220.9,177.1,3533,7.9,96,13,0,1,1
+Movie_2,Warner Bros,Sci-Fi,PG,Foreign Language,2007,2000s,125,179.3,115.8,-63.5,26.2,2732,7.8,99,8,1,1,1
+Movie_3,Warner Bros,Thriller,R,Foreign Language,2010,2010s,161,100.9,169.9,69.0,35.3,896,4.1,58,8,1,1,1
+Movie_4,Disney,Comedy,G,Bilingual,2012,2010s,167,32.2,68.0,35.8,20.3,687,7.0,18,2,1,1,1
+Movie_5,Sony Pictures,Horror,PG,English,2014,2010s,169,224.3,562.2,337.9,174.6,1593,5.6,95,5,0,0,1
+Movie_6,Universal,Animation,G,English,2012,2010s,131,98.1,548.3,450.2,190.0,1438,7.6,17,12,1,1,1
+Movie_7,Sony Pictures,Romance,R,Bilingual,2006,2000s,192,231.1,618.4,387.3,200.1,1510,4.4,27,13,1,1,1
+Movie_8,Paramount,Sci-Fi,R,Foreign Language,2004,2000s,87,180.8,180.8,0.0,26.8,3070,8.7,29,2,1,1,1
+Movie_9,Warner Bros,Animation,PG-13,Bilingual,2016,2010s,77,91.7,324.9,233.2,118.7,3292,7.6,24,10,1,1,1
+Movie_10,Disney,Drama,PG-13,English,2014,2010s,142,6.1,27.3,21.2,10.2,2579,9.3,32,6,1,1,1
+Movie_11,Netflix Originals,Action,R,English,2019,2010s,167,116.8,70.9,-45.9,8.3,1480,8.8,49,2,0,0,1
+Movie_12,Paramount,Drama,PG-13,Bilingual,2004,2000s,117,232.6,1327.6,1095.0,516.8,2233,5.1,87,9,0,1,1
+Movie_13,Disney,Animation,G,English,2003,2000s,80,90.5,77.1,-13.4,12.8,2910,7.0,39,1,0,0,1
+Movie_14,Paramount,Romance,R,English,2002,2000s,199,182.4,370.6,188.2,141.1,3462,4.8,26,7,1,1,1
+Movie_15,Paramount,Comedy,PG-13,English,2003,2000s,180,232.3,568.8,336.5,168.4,3258,6.3,16,1,0,0,1
+Movie_16,Sony Pictures,Sci-Fi,G,English,2006,2000s,183,70.6,209.5,138.9,75.9,1523,4.6,69,14,0,1,1
+Movie_17,Paramount,Action,G,Bilingual,2002,2000s,117,324.6,1677.5,1352.9,602.9,1375,5.9,71,5,0,0,1
+Movie_18,Warner Bros,Horror,G,Foreign Language,2014,2010s,199,103.4,447.9,344.5,175.0,1391,4.4,47,10,0,1,1
+Movie_19,Paramount,Animation,G,Foreign Language,2016,2010s,89,322.2,1102.3,780.1,171.7,3987,9.3,20,7,0,1,1
+Movie_20,Netflix Originals,Sci-Fi,PG-13,English,2018,2010s,182,210.1,820.8,610.7,160.0,2641,7.4,82,6,1,1,1
+Movie_21,Sony Pictures,Horror,PG,Foreign Language,2012,2010s,192,50.2,203.3,153.1,48.3,538,5.4,19,2,0,0,1
+Movie_22,Netflix Originals,Horror,PG-13,Foreign Language,2004,2000s,137,327.0,1747.7,1420.7,611.9,2294,5.7,30,0,1,1,1
+Movie_23,Sony Pictures,Comedy,R,Bilingual,2004,2000s,114,96.2,518.8,422.6,163.6,1362,5.1,87,8,0,1,1
+Movie_24,Sony Pictures,Action,R,Foreign Language,2002,2000s,86,223.8,1132.7,908.9,446.2,3109,3.5,26,14,0,1,1
+Movie_25,Warner Bros,Action,PG-13,Bilingual,2003,2000s,113,31.0,166.1,135.1,44.1,2885,6.8,57,4,1,1,1
+Movie_26,Disney,Action,PG,Bilingual,2011,2010s,101,77.5,145.1,67.6,52.6,4121,5.6,81,7,0,1,1
+Movie_27,Warner Bros,Action,R,English,2005,2000s,180,259.1,602.9,343.8,89.1,1592,8.3,41,12,0,1,1
+Movie_28,Universal,Sci-Fi,PG-13,Foreign Language,2014,2010s,133,125.6,629.6,504.0,138.2,1291,4.8,94,2,1,1,1
+Movie_29,Warner Bros,Thriller,R,Bilingual,2021,2020s,82,343.5,1184.8,841.3,324.8,1231,4.2,43,1,1,1,1
+Movie_30,Sony Pictures,Romance,PG,Bilingual,2013,2010s,173,214.1,709.3,495.2,80.4,1543,8.9,34,0,1,1,1
+Movie_31,Universal,Thriller,R,Foreign Language,2002,2000s,155,332.4,1849.6,1517.2,684.4,3448,7.5,25,13,1,1,1
+Movie_32,Universal,Horror,PG-13,English,2017,2010s,172,48.9,137.5,88.6,37.2,3021,7.6,32,0,1,1,1
+Movie_33,Universal,Thriller,PG-13,English,2018,2010s,188,214.3,487.0,272.7,117.8,2593,6.2,37,2,0,0,1
+Movie_34,Paramount,Sci-Fi,PG,Foreign Language,2021,2020s,112,112.1,553.3,441.2,156.8,2446,3.6,41,14,0,1,1
+Movie_35,Warner Bros,Thriller,PG,English,2015,2010s,76,142.9,187.4,44.5,42.6,3688,8.9,23,14,0,1,1
+Movie_36,Disney,Animation,R,Bilingual,2004,2000s,156,281.5,1174.3,892.8,404.5,3009,9.2,66,14,1,1,1
+Movie_37,Universal,Horror,PG-13,Bilingual,2024,2020s,208,90.3,361.8,271.5,83.9,1624,6.4,40,7,1,1,1
+Movie_38,Warner Bros,Comedy,PG,Bilingual,2004,2000s,114,57.0,148.6,91.6,33.0,2199,7.7,18,13,1,1,1
+Movie_39,Paramount,Thriller,PG,Bilingual,2024,2020s,172,206.5,893.2,686.7,291.2,1723,6.4,55,7,1,1,1
+Movie_40,Sony Pictures,Thriller,G,English,2015,2010s,178,15.0,35.2,20.2,4.9,4266,7.8,69,12,0,1,1
+Movie_41,Paramount,Thriller,PG-13,English,2004,2000s,141,304.1,456.0,151.9,90.3,2362,5.8,37,8,1,1,1
+Movie_42,Disney,Animation,PG,English,2000,2000s,164,263.4,207.2,-56.2,80.2,3699,4.8,18,0,0,0,1
+Movie_43,Universal,Drama,G,Foreign Language,2007,2000s,130,48.5,202.8,154.3,42.7,3641,6.3,42,5,0,0,1
+Movie_44,Netflix Originals,Action,PG-13,Foreign Language,2009,2000s,171,203.6,1118.6,915.0,310.6,811,5.9,35,3,0,0,1
+Movie_45,Paramount,Comedy,G,Bilingual,2018,2010s,184,275.0,662.6,387.6,195.0,2572,7.5,18,13,0,1,1
+Movie_46,Paramount,Romance,PG-13,Bilingual,2020,2020s,114,312.6,946.7,634.1,279.4,4454,6.1,76,14,1,1,1
+Movie_47,Disney,Sci-Fi,R,English,2002,2000s,193,101.2,301.5,200.3,60.6,2052,6.9,95,10,1,1,1
+Movie_48,Paramount,Romance,PG,Foreign Language,2008,2000s,145,122.4,653.8,531.4,102.9,4383,6.8,76,13,0,1,1
+Movie_49,Paramount,Animation,PG-13,Bilingual,2020,2020s,79,250.6,743.0,492.4,228.5,2156,4.1,38,11,1,1,1
+Movie_50,Disney,Romance,R,Bilingual,2011,2010s,139,247.5,492.5,245.0,66.9,1792,4.9,34,6,0,1,1
+Movie_51,Warner Bros,Horror,PG-13,Foreign Language,2003,2000s,167,292.3,622.4,330.1,162.0,3400,4.6,11,1,1,1,1
+Movie_52,Universal,Drama,R,English,2020,2020s,78,304.6,974.7,670.1,226.3,2460,6.9,70,1,0,0,1
+Movie_53,Sony Pictures,Comedy,R,Foreign Language,2012,2010s,88,174.7,641.8,467.1,122.7,4387,4.4,82,3,0,0,1
+Movie_54,Disney,Sci-Fi,PG,Bilingual,2024,2020s,188,185.3,551.8,366.5,105.7,2256,5.3,85,3,0,0,1
+Movie_55,Disney,Comedy,PG-13,Foreign Language,2005,2000s,115,87.8,310.5,222.7,86.4,3323,3.5,67,1,1,1,1
+Movie_56,Warner Bros,Horror,PG,Foreign Language,2022,2020s,134,301.6,268.9,-32.7,80.2,2915,9.0,90,13,0,1,1
+Movie_57,Warner Bros,Drama,R,Foreign Language,2008,2000s,117,290.2,259.1,-31.1,90.0,3567,8.3,86,14,1,1,1
+Movie_58,Warner Bros,Horror,G,English,2022,2020s,201,143.9,287.4,143.5,105.4,663,6.1,86,8,1,1,1
+Movie_59,Disney,Action,R,Foreign Language,2024,2020s,85,236.9,469.6,232.7,120.1,2427,8.1,32,8,1,1,1
+Movie_60,Netflix Originals,Animation,R,Foreign Language,2002,2000s,157,167.2,459.1,291.9,102.6,1850,7.5,30,9,1,1,1
+Movie_61,Paramount,Action,G,English,2014,2010s,104,35.4,66.8,31.4,17.0,4042,9.3,61,14,0,1,1
+Movie_62,Warner Bros,Romance,G,Foreign Language,2019,2010s,88,266.0,1048.0,782.0,396.5,1036,4.7,80,15,1,1,1
+Movie_63,Netflix Originals,Sci-Fi,PG-13,Foreign Language,2022,2020s,179,59.6,210.4,150.8,80.8,2390,4.1,24,15,0,1,1
+Movie_64,Universal,Horror,R,Bilingual,2013,2010s,137,293.0,1726.2,1433.2,271.3,2071,6.2,28,2,0,0,1
+Movie_65,Paramount,Horror,PG-13,English,2000,2000s,200,102.6,219.8,117.2,53.9,2706,8.7,67,12,1,1,1
+Movie_66,Netflix Originals,Sci-Fi,PG,Bilingual,2018,2010s,180,137.1,714.0,576.9,267.1,3388,3.8,70,12,1,1,1
+Movie_67,Netflix Originals,Action,PG,Bilingual,2004,2000s,100,178.3,667.9,489.6,172.2,908,8.7,66,0,1,1,1
+Movie_68,Universal,Drama,R,Foreign Language,2002,2000s,161,167.0,973.7,806.7,120.8,3161,7.2,60,12,1,1,1
+Movie_69,Disney,Action,PG-13,English,2019,2010s,148,28.6,113.6,85.0,44.7,2277,9.5,21,14,0,1,1
+Movie_70,Disney,Action,G,Foreign Language,2010,2010s,170,279.7,591.2,311.5,132.2,2675,6.1,41,5,0,0,1
+Movie_71,Universal,Thriller,PG,English,2019,2010s,111,240.7,779.2,538.5,185.3,1540,4.9,91,14,0,1,1
+Movie_72,Warner Bros,Animation,PG,Bilingual,2011,2010s,183,345.7,741.6,395.9,141.4,3962,7.6,68,15,1,1,1
+Movie_73,Universal,Romance,PG,Foreign Language,2018,2010s,80,107.1,465.5,358.4,84.9,2121,9.4,94,15,0,1,1
+Movie_74,Sony Pictures,Romance,PG-13,Foreign Language,2007,2000s,110,224.6,879.3,654.7,98.3,3147,7.3,90,1,1,1,1
+Movie_75,Disney,Drama,PG-13,Bilingual,2002,2000s,181,318.8,732.3,413.5,191.7,3721,4.6,26,8,1,1,1
+Movie_76,Warner Bros,Horror,R,English,2023,2020s,194,305.3,1503.1,1197.8,586.1,3589,9.3,28,11,1,1,1
+Movie_77,Warner Bros,Horror,PG-13,Foreign Language,2017,2010s,142,47.6,120.3,72.7,25.4,4351,7.0,91,15,0,1,1
+Movie_78,Paramount,Sci-Fi,G,English,2020,2020s,152,26.8,134.8,108.0,15.3,1072,7.4,24,9,0,1,1
+Movie_79,Sony Pictures,Sci-Fi,R,Bilingual,2017,2010s,182,51.8,155.1,103.3,34.8,4126,7.0,29,15,0,1,1
+Movie_80,Paramount,Action,PG-13,English,2022,2020s,135,132.8,390.2,257.4,82.0,3308,8.6,22,1,1,1,1
+Movie_81,Sony Pictures,Comedy,PG,Foreign Language,2014,2010s,80,36.6,61.0,24.4,24.2,1497,3.8,52,2,0,0,1
+Movie_82,Netflix Originals,Sci-Fi,G,English,2007,2000s,75,118.4,155.3,36.9,40.7,1032,5.2,28,3,0,0,1
+Movie_83,Netflix Originals,Action,G,Bilingual,2011,2010s,157,277.5,501.9,224.4,69.3,714,3.6,43,3,1,1,1
+Movie_84,Netflix Originals,Animation,G,English,2024,2020s,190,129.9,489.1,359.2,155.6,677,6.5,88,14,1,1,1
+Movie_85,Universal,Animation,PG-13,Bilingual,2012,2010s,188,152.1,166.4,14.3,47.0,1819,3.9,20,4,0,0,1
+Movie_86,Paramount,Horror,PG,Bilingual,2014,2010s,104,179.4,514.2,334.8,170.0,4095,8.6,93,13,0,1,1
+Movie_87,Warner Bros,Romance,G,English,2014,2010s,155,142.6,643.5,500.9,136.6,1544,6.1,95,15,0,1,1
+Movie_88,Paramount,Comedy,PG-13,Foreign Language,2013,2010s,108,38.3,174.8,136.5,46.9,4418,6.8,85,3,1,1,1
+Movie_89,Warner Bros,Thriller,PG-13,Foreign Language,2023,2020s,154,22.7,47.3,24.6,7.7,2578,5.6,83,7,1,1,1
+Movie_90,Warner Bros,Romance,PG,Bilingual,2003,2000s,184,268.1,980.6,712.5,296.6,3013,8.6,89,8,0,1,1
+Movie_91,Netflix Originals,Horror,PG,Bilingual,2010,2010s,111,126.1,188.9,62.8,26.9,785,6.9,61,2,0,0,1
+Movie_92,Disney,Thriller,G,Foreign Language,2014,2010s,158,122.6,310.8,188.2,39.0,2942,8.2,82,4,0,0,1
+Movie_93,Warner Bros,Comedy,PG-13,Foreign Language,2008,2000s,188,157.9,447.2,289.3,113.5,3592,6.0,37,13,1,1,1
+Movie_94,Universal,Animation,PG-13,Bilingual,2016,2010s,176,235.2,176.4,-58.8,28.5,531,9.4,17,4,0,0,1
+Movie_95,Paramount,Comedy,G,Bilingual,2000,2000s,108,176.6,506.6,330.0,135.6,2549,5.8,39,2,1,1,1
+Movie_96,Universal,Action,PG,Foreign Language,2014,2010s,184,322.8,1692.0,1369.2,316.2,2210,6.9,91,0,1,1,1
+Movie_97,Netflix Originals,Animation,PG-13,English,2022,2020s,102,322.3,317.4,-4.9,81.6,2140,5.0,85,9,1,1,1
+Movie_98,Disney,Romance,G,English,2024,2020s,104,63.0,208.4,145.4,69.4,4210,6.7,34,4,1,1,1
+Movie_99,Netflix Originals,Horror,PG-13,English,2006,2000s,94,64.9,87.0,22.1,20.8,2523,4.6,90,10,1,1,1
+Movie_100,Warner Bros,Animation,G,Bilingual,2002,2000s,145,166.8,662.6,495.8,81.0,2578,7.0,55,14,1,1,1
+Movie_101,Sony Pictures,Horror,PG,Bilingual,2002,2000s,98,227.4,1336.1,1108.7,319.1,2074,7.2,74,14,0,1,1
+Movie_102,Disney,Animation,R,Bilingual,2016,2010s,101,57.0,47.9,-9.1,6.0,3425,8.4,53,1,0,0,1
+Movie_103,Universal,Drama,G,Foreign Language,2011,2010s,179,133.6,274.7,141.1,31.8,2948,8.1,96,2,1,1,1
+Movie_104,Netflix Originals,Thriller,R,English,2009,2000s,113,91.9,476.4,384.5,67.9,3218,5.5,84,9,1,1,1
+Movie_105,Sony Pictures,Comedy,PG-13,English,2009,2000s,159,197.8,799.0,601.2,278.6,3378,8.4,95,13,0,1,1
+Movie_106,Netflix Originals,Romance,PG-13,Foreign Language,2009,2000s,199,67.2,112.8,45.6,13.9,1134,4.7,27,1,0,0,1
+Movie_107,Sony Pictures,Drama,PG-13,Foreign Language,2019,2010s,117,135.0,188.0,53.0,39.3,2182,7.8,15,14,0,1,1
+Movie_108,Universal,Animation,R,Foreign Language,2007,2000s,195,189.2,416.6,227.4,126.4,2006,8.9,34,14,1,1,1
+Movie_109,Netflix Originals,Thriller,G,Bilingual,2005,2000s,110,286.8,1407.3,1120.5,343.6,3126,8.7,16,3,1,1,1
+Movie_110,Universal,Comedy,G,Bilingual,2024,2020s,206,60.3,179.2,118.9,68.8,875,4.4,65,14,0,1,1
+Movie_111,Disney,Action,G,Bilingual,2012,2010s,95,178.2,320.2,142.0,121.4,1805,5.7,13,4,1,1,1
+Movie_112,Disney,Animation,R,English,2022,2020s,195,291.7,1363.3,1071.6,168.7,4210,6.2,10,6,1,1,1
+Movie_113,Netflix Originals,Horror,PG,Foreign Language,2007,2000s,182,108.9,83.0,-25.9,9.9,2372,7.3,89,0,1,1,1
+Movie_114,Sony Pictures,Drama,G,Bilingual,2009,2000s,136,153.1,594.3,441.2,178.6,3221,6.9,33,2,1,1,1
+Movie_115,Sony Pictures,Animation,PG-13,English,2001,2000s,139,224.3,1322.4,1098.1,159.0,3729,8.0,55,3,0,0,1
+Movie_116,Disney,Action,G,Foreign Language,2011,2010s,119,193.4,962.0,768.6,379.3,2403,8.5,97,5,1,1,1
+Movie_117,Universal,Animation,G,Foreign Language,2001,2000s,126,106.2,78.7,-27.5,15.2,4323,8.8,50,15,1,1,1
+Movie_118,Universal,Sci-Fi,PG,Bilingual,2009,2000s,159,128.2,614.7,486.5,225.5,2289,5.1,57,12,1,1,1
+Movie_119,Universal,Animation,G,English,2011,2010s,96,323.9,1087.0,763.1,305.2,2263,7.9,20,9,0,1,1
+Movie_120,Universal,Romance,G,English,2021,2020s,184,107.0,315.9,208.9,74.0,1939,4.5,66,13,1,1,1
+Movie_121,Disney,Thriller,G,English,2011,2010s,115,182.0,841.6,659.6,237.6,3976,9.2,28,1,1,1,1
+Movie_122,Sony Pictures,Romance,PG-13,Bilingual,2011,2010s,114,137.1,496.3,359.2,115.7,2023,7.6,57,4,0,0,1
+Movie_123,Universal,Romance,R,English,2020,2020s,81,101.1,584.6,483.5,126.3,2620,7.9,73,8,0,1,1
+Movie_124,Netflix Originals,Horror,PG-13,Foreign Language,2022,2020s,106,321.2,1028.4,707.2,156.1,2351,4.3,19,2,1,1,1
+Movie_125,Warner Bros,Romance,PG,English,2022,2020s,151,27.4,95.4,68.0,14.5,3112,8.6,99,7,1,1,1
+Movie_126,Universal,Sci-Fi,R,Foreign Language,2015,2010s,169,14.1,50.0,35.9,14.2,1031,6.3,80,2,0,0,1
+Movie_127,Disney,Animation,PG,English,2016,2010s,93,146.7,403.7,257.0,49.4,3131,4.3,50,11,1,1,1
+Movie_128,Sony Pictures,Thriller,PG-13,English,2016,2010s,106,319.2,256.9,-62.3,38.2,1174,6.6,48,11,0,1,1
+Movie_129,Disney,Horror,PG-13,Foreign Language,2006,2000s,107,224.1,791.0,566.9,101.3,2685,7.3,88,4,0,0,1
+Movie_130,Netflix Originals,Action,PG-13,Foreign Language,2000,2000s,142,33.0,188.7,155.7,53.9,2206,7.4,83,15,0,1,1
+Movie_131,Paramount,Horror,R,English,2015,2010s,178,89.5,442.2,352.7,52.2,3320,5.3,19,13,1,1,1
+Movie_132,Universal,Romance,PG,Bilingual,2019,2010s,156,54.6,286.0,231.4,62.8,4495,7.9,54,3,1,1,1
+Movie_133,Universal,Comedy,PG-13,English,2008,2000s,87,160.1,204.1,44.0,58.1,4039,5.2,59,5,0,0,1
+Movie_134,Disney,Drama,PG-13,English,2015,2010s,153,348.6,1069.3,720.7,233.1,4371,6.5,21,7,1,1,1
+Movie_135,Netflix Originals,Action,PG-13,Bilingual,2009,2000s,195,175.7,940.5,764.8,124.4,3970,5.2,11,8,0,1,1
+Movie_136,Sony Pictures,Romance,G,English,2001,2000s,124,143.2,520.8,377.6,112.4,801,5.7,46,8,1,1,1
+Movie_137,Warner Bros,Comedy,PG,Foreign Language,2012,2010s,168,133.8,793.1,659.3,200.4,2967,8.0,35,1,0,0,1
+Movie_138,Sony Pictures,Romance,R,Foreign Language,2015,2010s,206,184.2,243.0,58.8,36.1,1804,4.3,88,10,1,1,1
+Movie_139,Universal,Horror,PG,Foreign Language,2015,2010s,103,286.4,723.4,437.0,245.3,1760,9.4,84,15,0,1,1
+Movie_140,Warner Bros,Action,R,Bilingual,2018,2010s,172,170.8,577.9,407.1,63.3,1492,4.4,97,6,0,1,1
+Movie_141,Sony Pictures,Thriller,PG,Foreign Language,2004,2000s,203,147.5,239.2,91.7,84.8,4075,8.1,70,4,0,0,1
+Movie_142,Disney,Romance,PG,Bilingual,2021,2020s,119,170.0,437.3,267.3,115.4,1902,6.3,78,15,1,1,1
+Movie_143,Sony Pictures,Horror,PG-13,Bilingual,2007,2000s,148,329.8,1946.6,1616.8,480.2,3387,7.7,98,11,1,1,1
+Movie_144,Paramount,Comedy,PG-13,Foreign Language,2018,2010s,176,238.4,617.1,378.7,69.5,1689,8.4,28,11,0,1,1
+Movie_145,Netflix Originals,Animation,PG,Foreign Language,2006,2000s,144,74.7,258.6,183.9,71.4,3534,4.3,88,1,0,0,1
+Movie_146,Netflix Originals,Sci-Fi,R,Bilingual,2001,2000s,195,39.6,91.7,52.1,35.7,521,4.1,27,13,0,1,1
+Movie_147,Paramount,Sci-Fi,PG,English,2024,2020s,90,337.6,765.1,427.5,208.3,3171,8.9,21,5,0,0,1
+Movie_148,Universal,Thriller,R,Foreign Language,2015,2010s,149,69.3,320.1,250.8,86.6,1722,8.8,11,10,0,1,1
+Movie_149,Warner Bros,Animation,PG-13,Bilingual,2004,2000s,124,298.6,917.9,619.3,293.1,1165,8.4,52,5,1,1,1
+Movie_150,Disney,Sci-Fi,R,Bilingual,2005,2000s,178,215.8,866.0,650.2,109.1,1843,8.5,75,5,0,0,1
+Movie_151,Netflix Originals,Sci-Fi,PG-13,Foreign Language,2000,2000s,143,95.0,170.6,75.6,54.1,2885,9.2,48,8,0,1,1
+Movie_152,Netflix Originals,Sci-Fi,PG-13,Bilingual,2001,2000s,115,235.4,720.2,484.8,265.4,4281,5.9,74,3,1,1,1
+Movie_153,Disney,Sci-Fi,G,Foreign Language,2007,2000s,191,335.3,1049.5,714.2,235.9,2030,8.0,87,6,1,1,1
+Movie_154,Universal,Animation,R,English,2016,2010s,103,247.8,230.3,-17.5,58.0,4198,3.9,80,5,0,0,1
+Movie_155,Sony Pictures,Sci-Fi,G,Foreign Language,2022,2020s,205,206.2,206.2,0.0,28.8,2357,6.2,17,14,1,1,1
+Movie_156,Paramount,Animation,PG-13,Foreign Language,2021,2020s,176,283.4,1269.1,985.7,209.9,3554,5.0,10,1,0,0,1
+Movie_157,Netflix Originals,Comedy,R,Bilingual,2017,2010s,92,348.0,1962.8,1614.8,365.3,629,9.4,70,4,0,0,1
+Movie_158,Disney,Thriller,R,Foreign Language,2014,2010s,171,305.0,1673.6,1368.6,438.1,4082,4.0,94,3,1,1,1
+Movie_159,Disney,Drama,PG,Bilingual,2023,2020s,80,342.7,1744.9,1402.2,550.9,3258,9.4,69,12,1,1,1
+Movie_160,Disney,Romance,G,English,2004,2000s,103,100.1,566.1,466.0,161.0,2217,3.7,94,7,0,1,1
+Movie_161,Disney,Action,PG-13,English,2014,2010s,87,211.2,922.5,711.3,213.7,2147,5.0,15,1,0,0,1
+Movie_162,Universal,Romance,G,Foreign Language,2018,2010s,157,211.3,887.2,675.9,227.5,3204,4.9,28,9,1,1,1
+Movie_163,Paramount,Drama,PG,Bilingual,2020,2020s,87,239.2,850.9,611.7,182.4,3249,9.3,92,13,1,1,1
+Movie_164,Paramount,Thriller,PG,Bilingual,2005,2000s,132,265.3,823.6,558.3,196.8,3800,5.3,28,13,0,1,1
+Movie_165,Universal,Sci-Fi,R,Foreign Language,2008,2000s,190,75.2,305.1,229.9,96.8,2693,8.6,21,1,0,0,1
+Movie_166,Disney,Action,G,Foreign Language,2002,2000s,130,69.9,327.8,257.9,126.9,1741,6.4,52,6,0,1,1
+Movie_167,Sony Pictures,Animation,PG-13,Bilingual,2007,2000s,176,245.0,1070.8,825.8,356.2,1817,9.0,80,14,1,1,1
+Movie_168,Universal,Horror,R,English,2011,2010s,100,181.9,588.5,406.6,207.1,3619,8.3,70,11,0,1,1
+Movie_169,Sony Pictures,Sci-Fi,PG-13,Bilingual,2023,2020s,181,55.3,107.0,51.7,18.1,1851,5.3,35,15,0,1,1
+Movie_170,Sony Pictures,Animation,G,Foreign Language,2023,2020s,118,226.4,724.1,497.7,102.8,1193,7.9,55,5,1,1,1
+Movie_171,Disney,Action,R,Bilingual,2002,2000s,76,331.1,1382.4,1051.3,166.4,1447,6.0,90,0,0,0,1
+Movie_172,Warner Bros,Action,PG-13,Foreign Language,2019,2010s,198,225.0,1268.2,1043.2,329.3,527,7.5,12,0,1,1,1
+Movie_173,Disney,Horror,PG-13,Bilingual,2000,2000s,185,178.3,773.5,595.2,290.4,938,8.3,32,7,0,1,1
+Movie_174,Warner Bros,Horror,R,Bilingual,2012,2010s,192,32.3,186.6,154.3,35.5,1425,6.9,99,1,0,0,1
+Movie_175,Disney,Thriller,PG,Foreign Language,2017,2010s,118,169.2,677.2,508.0,227.1,3141,4.0,65,1,0,0,1
+Movie_176,Disney,Animation,PG,Foreign Language,2008,2000s,146,21.1,19.2,-1.9,2.1,3195,8.9,82,0,1,1,1
+Movie_177,Sony Pictures,Thriller,PG-13,English,2002,2000s,174,108.3,390.1,281.8,83.9,1858,7.6,79,2,0,0,1
+Movie_178,Disney,Comedy,PG-13,Foreign Language,2013,2010s,176,85.1,78.1,-7.0,22.7,621,9.3,51,15,1,1,1
+Movie_179,Universal,Thriller,PG,Bilingual,2013,2010s,172,69.1,257.2,188.1,87.3,1709,4.0,89,2,0,0,1
+Movie_180,Disney,Drama,G,English,2023,2020s,98,139.4,346.2,206.8,72.0,2321,3.5,49,3,1,1,1
+Movie_181,Warner Bros,Thriller,PG-13,Bilingual,2014,2010s,101,197.2,654.4,457.2,83.7,2770,3.7,55,12,1,1,1
+Movie_182,Universal,Thriller,PG-13,Bilingual,2024,2020s,137,34.2,186.6,152.4,40.0,3307,6.9,31,8,0,1,1
+Movie_183,Sony Pictures,Drama,PG,Bilingual,2002,2000s,151,62.7,126.5,63.8,22.2,1979,6.4,19,15,0,1,1
+Movie_184,Paramount,Comedy,PG,Bilingual,2004,2000s,160,110.1,629.6,519.5,225.8,3793,8.5,58,10,1,1,1
+Movie_185,Universal,Romance,R,Bilingual,2019,2010s,155,331.8,532.4,200.6,104.2,4467,4.6,60,7,1,1,1
+Movie_186,Paramount,Thriller,PG-13,Foreign Language,2011,2010s,121,44.3,159.5,115.2,61.6,610,7.6,80,6,1,1,1
+Movie_187,Paramount,Comedy,R,Foreign Language,2013,2010s,152,237.2,300.2,63.0,94.4,1131,5.0,94,2,1,1,1
+Movie_188,Disney,Thriller,PG-13,English,2017,2010s,182,179.8,1000.1,820.3,368.7,3373,6.8,56,3,0,0,1
+Movie_189,Warner Bros,Action,PG-13,English,2018,2010s,177,344.3,1455.0,1110.7,493.1,4455,9.3,52,0,0,0,1
+Movie_190,Warner Bros,Sci-Fi,PG,Bilingual,2014,2010s,203,134.1,408.6,274.5,53.7,2477,4.4,13,2,1,1,1
+Movie_191,Warner Bros,Horror,PG-13,English,2010,2010s,198,162.1,265.5,103.4,84.1,2294,5.6,22,10,1,1,1
+Movie_192,Sony Pictures,Comedy,R,Bilingual,2000,2000s,117,298.0,1211.0,913.0,184.5,2613,9.1,41,10,0,1,1
+Movie_193,Warner Bros,Sci-Fi,PG,English,2012,2010s,185,222.3,339.0,116.7,54.0,4117,5.9,88,12,1,1,1
+Movie_194,Warner Bros,Horror,PG-13,Foreign Language,2024,2020s,101,247.8,1208.8,961.0,253.5,1265,8.3,78,14,0,1,1
+Movie_195,Netflix Originals,Animation,PG-13,Foreign Language,2016,2010s,174,338.2,752.1,413.9,153.7,967,7.2,85,5,1,1,1
+Movie_196,Sony Pictures,Comedy,PG,Foreign Language,2021,2020s,153,51.2,58.8,7.6,8.4,3340,4.2,57,13,1,1,1
+Movie_197,Sony Pictures,Thriller,G,Bilingual,2013,2010s,119,69.1,276.1,207.0,39.2,1683,6.8,72,14,1,1,1
+Movie_198,Disney,Action,G,Foreign Language,2015,2010s,204,52.1,259.7,207.6,64.3,3304,7.4,62,15,1,1,1
+Movie_199,Sony Pictures,Action,G,Bilingual,2024,2020s,132,81.1,55.1,-26.0,13.1,3697,6.7,31,3,1,1,1
+Movie_200,Warner Bros,Romance,R,Bilingual,2017,2010s,187,288.8,210.5,-78.3,67.5,919,6.8,64,9,0,1,1
